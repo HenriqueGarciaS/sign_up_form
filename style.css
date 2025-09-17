@@ -1,0 +1,54 @@
+@font-face {
+    font-family: Norse;
+    src: url('./fonts/Norse-Bold.otf');
+}
+
+*{
+    padding:0;
+    margin:0;
+}
+
+.container{
+    display: flex;
+}
+
+.sidebar-background{
+    position: relative;
+    background-color: grey;
+    width: 500px;
+    height: 100vh;
+}
+
+.sidebar-logo{
+    display: flex;
+    position: absolute;
+    top: 150px;
+    background-color:  rgb(69, 69, 69);
+    width: 500px;
+}
+
+.sidebar-logo-image{
+    width: 150px;
+    height: 150px;
+}
+
+.sidebar-logo-text{
+    letter-spacing: 5px;
+    color: white;
+    font-family: Norse, sans-serif, 'Times new Roman';
+    font-size: 55px;
+    margin-left: 50px;
+    margin-top: 50px;
+}
+
+.description{
+    max-width: 50vw;
+}
+
+.description-main-text{
+    font-family: sans-serif, "Times new Roman";
+    margin-top:100px;
+    margin-left: 15px;
+    font-size:36px;
+
+}
