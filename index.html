@@ -23,17 +23,26 @@
                 </p>
             </div>
             <div class="form-container">
-                <form action="#" method="post">
-                    <div class="form-column">
+                <form action="#" method="post" id="form1">
+                    <div class="form-column left">
                         <label for="first_name" class="form-label">First Name:</label>
-                        <input type="text" name="first_name" class="form-text" placeholder="Type your first name"/>
+                        <input type="text" name="first_name" class="form-input" placeholder="Type your first name"/>
                         <label for="email" class="form-label">Email</label>
-                        <input type="email" name="email" class="form-email"/>
-                        <label for="password" label="form-label">Password</label>
-                        <input type="password" name="password" class="form-password"/>
+                        <input type="email" name="email" class="form-input"/>
+                        <label for="password" class="form-label">Password</label>
+                        <input type="password" name="password" class="form-input password"/>
+                    </div>
+                     <div class="form-column right">
+                        <label for="last_name" class="form-label">Last Name:</label>
+                        <input type="text" name="last_name" class="form-input" placeholder="Type your last name"/>
+                        <label for="phone" class="form-label">Email</label>
+                        <input type="tel" name="phone" class="form-input"/>
+                        <label for="confirm_password" class="form-label">Confirm Password</label>
+                        <input type="password" name="password" class="form-input password"/>
                     </div>
                 </form>
             </div>
+            <button>Create Account</button>
         </div>
     </div>
 </body>
